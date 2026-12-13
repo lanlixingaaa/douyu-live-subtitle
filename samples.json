@@ -1,0 +1,494 @@
+{
+  "url": "https://www.kaggle.com/api/v1/datasets/download/rtatman/speech-accent-archive/recordings%2Frecordings%2F",
+  "clips": {
+    "japanese1": {
+      "source": "b761b2b0e36ae7db79cd3e7662f5ef03be404a7dfd083e618eccbb22d460aec0",
+      "start": 620,
+      "end": 2196,
+      "sha256": "c5df235695869d5a0caf7a75b119bd8758f306a404b53ae9790efee19c5e5959",
+      "reference": "Please call Stella"
+    },
+    "japanese3": {
+      "source": "b790ab990e14f4e54a3e3f054842026d5582a10d0b89d9df716954b017488e77",
+      "start": 812,
+      "end": 2292,
+      "sha256": "7217b5c70907c0e2cbf28a32acf65edb7b8d7969fd04afe754505dc5db977ad0",
+      "reference": "Please call Stella"
+    },
+    "japanese4": {
+      "source": "1bc7c82ebbfe20b9718c6504dbc3471c7b430eda020af1bff4b60f889aff7ad3",
+      "start": 556,
+      "end": 1748,
+      "sha256": "84049232e5ffee87d20c46bbd2e871d6dd7a3a39114c64dada959dc7edd670d1",
+      "reference": "Please call Stella"
+    },
+    "korean1": {
+      "source": "ee5a7c2cb2d7ec13e9155fdec3e96efaeac5271a61a05314f97fbe1c967cc125",
+      "start": 1708,
+      "end": 2868,
+      "sha256": "7136ea17258f839a4137e18169539f4763d0a221333090317a3dee97ef925f2d",
+      "reference": "Please call Stella"
+    },
+    "korean4": {
+      "source": "9899a3c4dbb1004b4fcaa3d7b594b2a5ca23e4e2da1fa7532a77eeea07a66edd",
+      "start": 620,
+      "end": 2068,
+      "sha256": "f8ef68ad861fe1605145fa14a43f2bae74fabe7aed95909beda50db6a5cff652",
+      "reference": "Please call Stella"
+    },
+    "mandarin1": {
+      "source": "0969b37dd13d0a635ae96f923bac7feefa744cb2258ad8231ed4a2687f589abb",
+      "start": 1196,
+      "end": 2548,
+      "sha256": "b4f2b5271aee35d748187c9e8b94cb699df600e4535dbd6f214ce712f8c4a863",
+      "reference": "Please call Stella"
+    },
+    "mandarin2": {
+      "source": "6cee93b55a1fd7ca66059578136b31d6ffd657abf6ab257bae294296e6b33909",
+      "start": 844,
+      "end": 2260,
+      "sha256": "8b5bb70cf8e30ec0b47b9f6182ed834f0fdea9f356c0e98887a759e0ca0a263d",
+      "reference": "Please call Stella"
+    },
+    "mandarin3": {
+      "source": "6b756b59425fd9be63b8f446b086177ca716613586608550287b749166c17d65",
+      "start": 844,
+      "end": 2260,
+      "sha256": "dc2955e3212aaba4c8349f7340f2b426efeb6f1e08817565369a5cca53d854e2",
+      "reference": "Please call Stella"
+    },
+    "mandarin4": {
+      "source": "1146b06b6fe5b3a6b9c5858779519de70eba41b26b28d06d60b9c1834f02b705",
+      "start": 684,
+      "end": 2100,
+      "sha256": "ee6c2ae8e1929f07f1dbdf91a939b5af89d9200199cd02c8b9e514a178769ddb",
+      "reference": "Please call Stella"
+    },
+    "mandarin5": {
+      "source": "8661257725f5619f142f0758530adca6ea6fcbf590c14feac1a09108bd981497",
+      "start": 396,
+      "end": 1556,
+      "sha256": "0443a0d47f9e6f43e27e1d1e24f2c4eddcfaa9cab9c742af381fa80fc0924739",
+      "reference": "Please call Stella"
+    },
+    "polish1": {
+      "source": "f4783a3f8feacfcc2cb8bc8e449df03e01ac62eb72f1c9a1309f2f770716abcd",
+      "start": 588,
+      "end": 1428,
+      "sha256": "a5416199853b8059ff1bc9fdf6e1dcb47dc1c08ee3c288d263ef280ec016e856",
+      "reference": "Please call Stella"
+    },
+    "polish3": {
+      "source": "a6040747f138ba8edb3cd642e91e88b75dc9146f55e04d183fd99a80e5780b21",
+      "start": 460,
+      "end": 1588,
+      "sha256": "4fe05e606393b882e84ef4db64701ddfeae05f293bd38f3467c4e8fbf8f888df",
+      "reference": "Please call Stella"
+    },
+    "polish4": {
+      "source": "69786d93c7f3913bece5686c60c0702149b74dae00e453eb2f15ded53cc804e2",
+      "start": 780,
+      "end": 2292,
+      "sha256": "834050c8f3634da6e492fd869f4e3ae796556341947da5a906b16a39aa030ea5",
+      "reference": "Please call Stella"
+    },
+    "polish5": {
+      "source": "674e8d0a16a75281e18e406627a492ef4ac984fc7ad95a95d785c587f6a0e7aa",
+      "start": 332,
+      "end": 1524,
+      "sha256": "947b228608e178297aeeef956122c44fef784f552e0bb2f7933b960a5356f608",
+      "reference": "Please call Stella"
+    },
+    "russian1": {
+      "source": "ee13652a1da61ea555d9d2cdf92c1e29480900cc8eb27d036a95cb91f0d93c03",
+      "start": 300,
+      "end": 1588,
+      "sha256": "199a2b2f09f4cd7d84f76820ac3f2a8c90c8b1df2ccb998b562a5341fbb78b54",
+      "reference": "Please call Stella"
+    },
+    "russian2": {
+      "source": "1aaeacaeb1206a3ecb5ac8b5bf914e043af55840a49cd9d8aa2489314b7e04db",
+      "start": 780,
+      "end": 2068,
+      "sha256": "6cd01170b6f6ad273011353c8a820d8abb60d898bfbac8fdf2636f11a02d86b2",
+      "reference": "Please call Stella"
+    },
+    "russian3": {
+      "source": "33beaddf754b008de9c6831b695b86aa528b813601f0e8a031adc3bf56506132",
+      "start": 556,
+      "end": 1780,
+      "sha256": "89d081c540763bb3a7c1c9d79030272a74000d0b8c83a4abb03de79b695b134a",
+      "reference": "Please call Stella"
+    }
+  },
+  "tracks": {
+    "accent": {
+      "ms": 51838.0,
+      "sha256": "4b395b15e9eb961b514edde7b6e597284ed789841a7676464c21a775be8bea34",
+      "turns": [
+        {
+          "id": "japanese1",
+          "start": 0,
+          "end": 1576
+        },
+        {
+          "id": "japanese3",
+          "start": 3326,
+          "end": 4806
+        },
+        {
+          "id": "japanese4",
+          "start": 6556,
+          "end": 7748
+        },
+        {
+          "id": "korean1",
+          "start": 9498,
+          "end": 10658
+        },
+        {
+          "id": "korean4",
+          "start": 12408,
+          "end": 13856
+        },
+        {
+          "id": "mandarin1",
+          "start": 15606,
+          "end": 16958
+        },
+        {
+          "id": "mandarin2",
+          "start": 18708,
+          "end": 20124
+        },
+        {
+          "id": "mandarin3",
+          "start": 21874,
+          "end": 23290
+        },
+        {
+          "id": "mandarin4",
+          "start": 25040,
+          "end": 26456
+        },
+        {
+          "id": "mandarin5",
+          "start": 28206,
+          "end": 29366
+        },
+        {
+          "id": "polish1",
+          "start": 31116,
+          "end": 31956
+        },
+        {
+          "id": "polish3",
+          "start": 33706,
+          "end": 34834
+        },
+        {
+          "id": "polish4",
+          "start": 36584,
+          "end": 38096
+        },
+        {
+          "id": "polish5",
+          "start": 39846,
+          "end": 41038
+        },
+        {
+          "id": "russian1",
+          "start": 42788,
+          "end": 44076
+        },
+        {
+          "id": "russian2",
+          "start": 45826,
+          "end": 47114
+        },
+        {
+          "id": "russian3",
+          "start": 48864,
+          "end": 50088
+        }
+      ]
+    },
+    "rapid": {
+      "ms": 75444.0,
+      "sha256": "10c36397e2d0d227f7e5f0bfdb326e5e35c374287f5cf1806d3b27c5a562bfc7",
+      "turns": [
+        {
+          "id": "japanese1",
+          "start": 0,
+          "end": 1576
+        },
+        {
+          "id": "japanese3",
+          "start": 1756,
+          "end": 3236
+        },
+        {
+          "id": "japanese4",
+          "start": 3416,
+          "end": 4608
+        },
+        {
+          "id": "korean1",
+          "start": 4788,
+          "end": 5948
+        },
+        {
+          "id": "korean4",
+          "start": 6128,
+          "end": 7576
+        },
+        {
+          "id": "mandarin1",
+          "start": 7756,
+          "end": 9108
+        },
+        {
+          "id": "mandarin2",
+          "start": 9288,
+          "end": 10704
+        },
+        {
+          "id": "mandarin3",
+          "start": 10884,
+          "end": 12300
+        },
+        {
+          "id": "mandarin4",
+          "start": 12480,
+          "end": 13896
+        },
+        {
+          "id": "mandarin5",
+          "start": 14076,
+          "end": 15236
+        },
+        {
+          "id": "polish1",
+          "start": 15416,
+          "end": 16256
+        },
+        {
+          "id": "polish3",
+          "start": 16436,
+          "end": 17564
+        },
+        {
+          "id": "polish4",
+          "start": 17744,
+          "end": 19256
+        },
+        {
+          "id": "polish5",
+          "start": 19436,
+          "end": 20628
+        },
+        {
+          "id": "russian1",
+          "start": 20808,
+          "end": 22096
+        },
+        {
+          "id": "russian2",
+          "start": 22276,
+          "end": 23564
+        },
+        {
+          "id": "russian3",
+          "start": 23744,
+          "end": 24968
+        },
+        {
+          "id": "japanese1",
+          "start": 25148,
+          "end": 26724
+        },
+        {
+          "id": "japanese3",
+          "start": 26904,
+          "end": 28384
+        },
+        {
+          "id": "japanese4",
+          "start": 28564,
+          "end": 29756
+        },
+        {
+          "id": "korean1",
+          "start": 29936,
+          "end": 31096
+        },
+        {
+          "id": "korean4",
+          "start": 31276,
+          "end": 32724
+        },
+        {
+          "id": "mandarin1",
+          "start": 32904,
+          "end": 34256
+        },
+        {
+          "id": "mandarin2",
+          "start": 34436,
+          "end": 35852
+        },
+        {
+          "id": "mandarin3",
+          "start": 36032,
+          "end": 37448
+        },
+        {
+          "id": "mandarin4",
+          "start": 37628,
+          "end": 39044
+        },
+        {
+          "id": "mandarin5",
+          "start": 39224,
+          "end": 40384
+        },
+        {
+          "id": "polish1",
+          "start": 40564,
+          "end": 41404
+        },
+        {
+          "id": "polish3",
+          "start": 41584,
+          "end": 42712
+        },
+        {
+          "id": "polish4",
+          "start": 42892,
+          "end": 44404
+        },
+        {
+          "id": "polish5",
+          "start": 44584,
+          "end": 45776
+        },
+        {
+          "id": "russian1",
+          "start": 45956,
+          "end": 47244
+        },
+        {
+          "id": "russian2",
+          "start": 47424,
+          "end": 48712
+        },
+        {
+          "id": "russian3",
+          "start": 48892,
+          "end": 50116
+        },
+        {
+          "id": "japanese1",
+          "start": 50296,
+          "end": 51872
+        },
+        {
+          "id": "japanese3",
+          "start": 52052,
+          "end": 53532
+        },
+        {
+          "id": "japanese4",
+          "start": 53712,
+          "end": 54904
+        },
+        {
+          "id": "korean1",
+          "start": 55084,
+          "end": 56244
+        },
+        {
+          "id": "korean4",
+          "start": 56424,
+          "end": 57872
+        },
+        {
+          "id": "mandarin1",
+          "start": 58052,
+          "end": 59404
+        },
+        {
+          "id": "mandarin2",
+          "start": 59584,
+          "end": 61000
+        },
+        {
+          "id": "mandarin3",
+          "start": 61180,
+          "end": 62596
+        },
+        {
+          "id": "mandarin4",
+          "start": 62776,
+          "end": 64192
+        },
+        {
+          "id": "mandarin5",
+          "start": 64372,
+          "end": 65532
+        },
+        {
+          "id": "polish1",
+          "start": 65712,
+          "end": 66552
+        },
+        {
+          "id": "polish3",
+          "start": 66732,
+          "end": 67860
+        },
+        {
+          "id": "polish4",
+          "start": 68040,
+          "end": 69552
+        },
+        {
+          "id": "polish5",
+          "start": 69732,
+          "end": 70924
+        },
+        {
+          "id": "russian1",
+          "start": 71104,
+          "end": 72392
+        },
+        {
+          "id": "russian2",
+          "start": 72572,
+          "end": 73860
+        },
+        {
+          "id": "russian3",
+          "start": 74040,
+          "end": 75264
+        }
+      ]
+    },
+    "overlap": {
+      "ms": 39468.0,
+      "sha256": "7f6a3db822e28069eab63ba66d31d79858f80f685e59676b58663ac18402b855",
+      "turns": [
+        {
+          "id": "mixed",
+          "start": 0,
+          "end": 36000
+        },
+        {
+          "id": "russian1",
+          "start": 36180,
+          "end": 37468
+        }
+      ]
+    }
+  }
+}
