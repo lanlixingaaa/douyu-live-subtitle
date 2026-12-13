@@ -1,0 +1,11 @@
+{"ts": "2026-12-13T13:33:00Z", "lang": "en", "confidence": 0.9419, "state": "speech", "ms": 99.7, "text": "The tribal chief tin con...", "sample": "en", "seconds": 2.5, "roundTripMs": 113.7}
+{"ts": "2026-12-13T13:33:00Z", "lang": "en", "confidence": 0.9155, "state": "speech", "ms": 113.1, "text": "called for the boy and presented him the ch-", "sample": "en", "seconds": 2.5, "roundTripMs": 125.0}
+{"ts": "2026-12-13T13:33:00Z", "lang": "ja", "confidence": 0.9878, "state": "speech", "ms": 117.8, "text": "うちの中学は弁当性で", "sample": "ja", "seconds": 2.5, "roundTripMs": 119.4}
+{"ts": "2026-12-13T13:33:00Z", "lang": "ja", "confidence": 0.9927, "state": "speech", "ms": 131.6, "text": "持っていけない場合は50円の学校半年", "sample": "ja", "seconds": 2.5, "roundTripMs": 143.0}
+{"ts": "2026-12-13T13:33:00Z", "lang": "ko", "confidence": 0.9878, "state": "speech", "ms": 102.0, "text": "조금만 생각을 하면서 살면", "sample": "ko", "seconds": 2.5, "roundTripMs": 113.9}
+{"ts": "2026-12-13T13:33:00Z", "lang": "ko", "confidence": 0.9688, "state": "speech", "ms": 90.8, "text": "훨씬 편할거야", "sample": "ko", "seconds": 2.143, "roundTripMs": 103.6}
+{"ts": "2026-12-13T13:33:00Z", "lang": "zh", "confidence": 0.9971, "state": "other", "ms": 65.3, "text": "", "sample": "zh", "seconds": 2.5, "roundTripMs": 77.6}
+{"ts": "2026-12-13T13:33:00Z", "lang": "zh", "confidence": 0.9521, "state": "other", "ms": 65.3, "text": "", "sample": "zh", "seconds": 2.5, "roundTripMs": 77.6}
+{"ts": "2026-12-13T13:33:00Z", "lang": null, "confidence": 0, "state": "silence", "ms": 0.1, "text": "", "sample": "silence", "seconds": 2.0, "roundTripMs": 13.5}
+{"ts": "2026-12-13T13:33:00Z", "lang": null, "confidence": 0, "state": "silence", "ms": 3.4, "text": "", "sample": "noise", "seconds": 2.0, "roundTripMs": 15.1}
+{"ts": "2026-12-13T13:33:00Z", "lang": null, "confidence": 0, "state": "silence", "ms": 4.7, "text": "", "sample": "music", "seconds": 2.0, "roundTripMs": 15.3}

@@ -1,0 +1,19 @@
+{"ts": "2026-12-13T13:29:00Z", "check": "idle five-state contract", "ok": true, "state": "idle", "ready": false, "workerAlive": false, "workerPid": null, "device": null, "activeCount": 0, "graceRemainingSec": null, "lastReleasedAt": null, "model": "whisper-small", "count": 0}
+{"ts": "2026-12-13T13:29:00Z", "check": "idle: no python CUDA context + memory baseline", "ok": true, "memIdleMB": 1614, "pythonPids": []}
+{"ts": "2026-12-13T13:29:00Z", "check": "start without X-Douyu-Subtitle -> 403", "ok": true, "status": 403}
+{"ts": "2026-12-13T13:29:00Z", "check": "start with evil Origin -> 403", "ok": true, "status": 403}
+{"ts": "2026-12-13T13:29:00Z", "check": "start with header + evil Origin -> 403", "ok": true, "status": 403}
+{"ts": "2026-12-13T13:29:00Z", "check": "OPTIONS -> 403 (no CORS preflight)", "ok": true, "status": 403}
+{"ts": "2026-12-13T13:29:00Z", "check": "start with header -> 200", "ok": true, "status": 200, "state": "loading", "ready": false, "workerAlive": true, "workerPid": 16508, "device": null, "activeCount": 1, "graceRemainingSec": null, "lastReleasedAt": null, "model": "whisper-small", "count": 0}
+{"ts": "2026-12-13T13:29:02Z", "check": "worker reached ready (loading -> ready)", "ok": true, "state": "ready", "ready": true, "workerAlive": true, "workerPid": 16508, "device": "cuda", "activeCount": 1, "graceRemainingSec": null, "lastReleasedAt": null, "model": "whisper-small", "count": 0, "loadSec": 2.0}
+{"ts": "2026-12-13T13:29:02Z", "check": "ready: GPU memory increased", "ok": true, "memIdleMB": 1614, "memReadyMB": 2357}
+{"ts": "2026-12-13T13:29:02Z", "check": "ready: python CUDA context present", "ok": true, "pythonPids": [24240]}
+{"ts": "2026-12-13T13:29:02Z", "check": "transcribe silence -> 200", "ok": true, "status": 200, "text": "", "lang": null, "confidence": 0, "state": "silence", "ms": 0.1}
+{"ts": "2026-12-13T13:29:02Z", "check": "two tabs: activeCount >= 2", "ok": true, "state": "ready", "ready": true, "workerAlive": true, "workerPid": 16508, "device": "cuda", "activeCount": 2, "graceRemainingSec": null, "lastReleasedAt": null, "model": "whisper-small", "count": 1}
+{"ts": "2026-12-13T13:29:02Z", "check": "close one of two: still ready, activeCount 1", "ok": true, "state": "ready", "ready": true, "workerAlive": true, "workerPid": 16508, "device": "cuda", "activeCount": 1, "graceRemainingSec": null, "lastReleasedAt": null, "model": "whisper-small", "count": 1}
+{"ts": "2026-12-13T13:29:38Z", "check": "after >30s with one tab heartbeating: worker NOT released", "ok": true, "state": "ready", "ready": true, "workerAlive": true, "workerPid": 16508, "device": "cuda", "activeCount": 1, "graceRemainingSec": null, "lastReleasedAt": null, "model": "whisper-small", "count": 1}
+{"ts": "2026-12-13T13:29:55Z", "check": "after 15s without heartbeat: session purged -> releasing", "ok": true, "state": "releasing", "ready": false, "workerAlive": true, "workerPid": 16508, "device": "cuda", "activeCount": 0, "graceRemainingSec": 24, "lastReleasedAt": null, "model": "whisper-small", "count": 1}
+{"ts": "2026-12-13T13:30:20Z", "check": "after 30s grace -> released", "ok": true, "state": "released", "ready": false, "workerAlive": false, "workerPid": null, "device": null, "activeCount": 0, "graceRemainingSec": null, "lastReleasedAt": "2026-12-13T13:30:19Z", "model": "whisper-small", "count": 1}
+{"ts": "2026-12-13T13:30:20Z", "check": "released: GPU memory returned to baseline", "ok": true, "memIdleMB": 1614, "memReleasedMB": 1586}
+{"ts": "2026-12-13T13:30:20Z", "check": "released: no python CUDA context", "ok": true, "pythonPids": []}
+{"ts": "2026-12-13T13:30:22Z", "check": "second wake reached ready", "ok": true, "state": "ready", "ready": true, "workerAlive": true, "workerPid": 27908, "device": "cuda", "activeCount": 1, "graceRemainingSec": null, "lastReleasedAt": null, "model": "whisper-small", "count": 1, "reloadSec": 2.0}

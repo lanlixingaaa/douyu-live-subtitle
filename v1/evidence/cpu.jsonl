@@ -1,0 +1,11 @@
+{"text": "The tribal chief tin con...", "lang": "en", "confidence": 0.9501, "state": "speech", "ms": 1989.0, "sample": "en", "seconds": 2.5, "roundTripMs": 2000.9}
+{"text": "called for the boy and presented him the ch-", "lang": "en", "confidence": 0.8788, "state": "speech", "ms": 1770.4, "sample": "en", "seconds": 2.5, "roundTripMs": 1781.9}
+{"text": "うちの中学は弁当性で", "lang": "ja", "confidence": 0.9913, "state": "speech", "ms": 1791.7, "sample": "ja", "seconds": 2.5, "roundTripMs": 1793.8}
+{"text": "持っていけない場合は50円の学校半年。", "lang": "ja", "confidence": 0.9933, "state": "speech", "ms": 1788.1, "sample": "ja", "seconds": 2.5, "roundTripMs": 1798.8}
+{"text": "조금만 생각을 하면서 살면", "lang": "ko", "confidence": 0.9852, "state": "speech", "ms": 1740.4, "sample": "ko", "seconds": 2.5, "roundTripMs": 1752.1}
+{"text": "훨씬 편할 거야", "lang": "ko", "confidence": 0.9483, "state": "speech", "ms": 1669.0, "sample": "ko", "seconds": 2.143, "roundTripMs": 1680.2}
+{"text": "", "lang": "zh", "confidence": 0.9965, "state": "other", "ms": 1500.8, "sample": "zh", "seconds": 2.5, "roundTripMs": 1503.2}
+{"text": "", "lang": "zh", "confidence": 0.9572, "state": "other", "ms": 1488.0, "sample": "zh", "seconds": 2.5, "roundTripMs": 1500.1}
+{"text": "", "lang": null, "confidence": 0, "state": "silence", "ms": 0.1, "sample": "silence", "seconds": 2.0, "roundTripMs": 10.3}
+{"text": "", "lang": null, "confidence": 0, "state": "silence", "ms": 3.6, "sample": "noise", "seconds": 2.0, "roundTripMs": 14.7}
+{"text": "", "lang": null, "confidence": 0, "state": "silence", "ms": 3.4, "sample": "music", "seconds": 2.0, "roundTripMs": 5.2}
