@@ -1,0 +1,5 @@
+# 发布到独立仓库时排除本地产物
+runtime/
+_scratch/
+__pycache__/
+*.log
